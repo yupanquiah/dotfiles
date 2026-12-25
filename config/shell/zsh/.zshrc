@@ -62,13 +62,13 @@ zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
 zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 
 # aliases
-if [ -f "$HOME/dev/me/dotfiles/config/shell/zsh/.aliases.sh" ]; then
-  source "$HOME/dev/me/dotfiles/config/shell/zsh/.aliases.sh"
+if [ -f "$HOME/Dev/me/dotfiles/config/shell/zsh/.aliases.sh" ]; then
+  source "$HOME/Dev/me/dotfiles/config/shell/zsh/.aliases.sh"
 fi
 
 # Shell integrations
 eval "$(fzf --zsh)"
-eval "$(zoxide init --cmd cd zsh)"
+eval "$(zoxide init zsh)"
 
 # bun completions
 [ -s "/home/astro/.bun/_bun" ] && source "/home/astro/.bun/_bun"
@@ -77,3 +77,7 @@ eval "$(zoxide init --cmd cd zsh)"
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 export PATH=$HOME/.local/bin:$PATH
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/yupan/.local/bin:$PATH"
